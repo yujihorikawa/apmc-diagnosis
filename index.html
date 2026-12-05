@@ -1,172 +1,172 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="仕事での強みと組織での役割を考えるAPMC診断の試作版"><title>APMC診断｜仕事でのあなたの役割</title><style>:root{color-scheme:light;--ink:#172c3b;--muted:#526570;--line:#d9e1e4;--bg:#eef3f4;--accent:#146c65;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.75}*{box-sizing:border-box}body{margin:0}header{background:#153341;color:#fff}.wrap{max-width:790px;margin:0 auto;padding:0 20px}.brand{display:flex;align-items:center;justify-content:space-between;padding:16px 20px}.logo{font-size:25px;letter-spacing:.15em;font-weight:900}.logo span:nth-child(1){color:#9bd0fa}.logo span:nth-child(2){color:#8ce0bd}.logo span:nth-child(3){color:#d1b4f7}.tag,.eyebrow{font-size:12px;letter-spacing:.1em;font-weight:750}.eyebrow{color:var(--accent)}main{padding-top:32px!important;padding-bottom:24px!important}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(20px,5vw,42px);margin-bottom:18px;box-shadow:0 8px 24px #172c3b08}h1{font-size:clamp(27px,5vw,42px);line-height:1.4;letter-spacing:-.04em;margin:15px 0}h2{line-height:1.5;font-size:clamp(21px,4vw,28px)}h3{font-size:18px}.lead{color:var(--muted);font-size:17px}.types{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:26px 0}.types div{display:grid;justify-items:center;padding:15px 3px;border-radius:12px;background:#f4f6f7}.types b{font-size:32px;line-height:1.2}.types small{color:var(--muted);font-size:12px}.a{--type:#a63d42}.p{--type:#285d98}.m{--type:#207653}.c{--type:#7346a0}.types div b,.typecode{color:var(--type)}button{font:inherit;cursor:pointer;border-radius:10px;padding:13px 19px;font-weight:700;border:1px solid transparent}button:focus-visible,summary:focus-visible{outline:3px solid #e29d3c;outline-offset:3px}.primary{background:var(--accent);color:white}.primary:hover{background:#0e514c}.primary:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#fff;border-color:var(--line);color:var(--ink)}.link{background:none;color:var(--muted);padding:8px 0;text-decoration:underline;font-size:13px}.note{font-size:13px;color:var(--muted);margin:18px 0 0}.quiztop,.nav{display:flex;justify-content:space-between;align-items:center;gap:10px}.quiztop{font-size:13px;color:var(--muted);font-weight:700}progress{width:100%;height:10px;appearance:none;border:0;border-radius:10px;overflow:hidden;margin:12px 0;background:#e3eceb}progress::-webkit-progress-bar{background:#e3eceb}progress::-webkit-progress-value{background:var(--accent)}progress::-moz-progress-bar{background:var(--accent)}.choice{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:white;border:1px solid var(--line);margin:9px 0;font-weight:550}.choice[aria-checked=true]{border:2px solid var(--accent);background:#e6f3ef;padding:12px 18px}.dot{width:19px;height:19px;border:2px solid #8b9ba4;border-radius:50%;flex:none}.choice[aria-checked=true] .dot{border:6px solid var(--accent)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}.pair div{background:#f1f5f5;padding:13px;border-radius:10px;font-size:14px}.pair b{display:block}.nav{margin-top:24px}.typecode{font-size:15px;font-weight:800;letter-spacing:.2em}.resulttitle{font-size:clamp(26px,5vw,38px);margin:8px 0}.barrow{display:grid;grid-template-columns:80px 1fr 45px;gap:10px;align-items:center;margin:10px 0}.track{height:12px;background:#e9eef0;border-radius:12px;overflow:hidden}.fill{height:100%;background:var(--type,#146c65)}.warning{border-left:3px solid #b57c29;background:#faf5e8;padding:13px;font-size:14px}.actions{display:flex;flex-wrap:wrap;gap:10px}.actions p{flex-basis:100%;margin:0;color:var(--muted)}details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:750}details p{white-space:pre-wrap;margin:8px 0}.candidates{padding:0;list-style:none}.candidates li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:9px 0}.selecttype{padding:7px 12px;background:#fff;border-color:var(--line);color:var(--ink);text-align:left}footer{font-size:12px;color:var(--muted);padding-bottom:28px!important}[hidden]{display:none!important}@media(max-width:480px){.wrap{padding-left:12px;padding-right:12px}.tag{font-size:10px}.types{gap:5px}.types strong{font-size:12px}.pair{gap:6px}.actions button{width:100%}} 
-</style></head><body><header><div class="wrap brand"><span class="logo">A<span>P</span><span>M</span><span>C</span></span><span class="tag">WORK STYLE / BETA 0.1</span></div></header><main class="wrap"><section id="home" class="panel"><div class="eyebrow">仕事での強みを知る、40の質問</div><h1>あなたは、組織の中で<br>どんな役割を担う人？</h1><p class="lead">行動・計画・管理・発想。4つの領域から、あなたの仕事のスタイルを全32パターンで考えます。</p><div class="types"><div class="a"><b>A</b><strong>勇者</strong><small>行動型</small></div><div class="p"><b>P</b><strong>賢者</strong><small>計画型</small></div><div class="m"><b>M</b><strong>僧侶</strong><small>管理型</small></div><div class="c"><b>C</b><strong>魔法使い</strong><small>発想型</small></div></div><p>直近6か月の仕事を振り返り、理想の自分ではなく、普段の自分に近い回答を選んでください。</p><button id="start" class="primary">診断を始める →</button><p class="note">無料・登録不要。回答はこのブラウザ内のみで処理し、外部には送信しません。検証前の試作版であり、能力の優劣や採用・人事評価を決めるものではありません。</p></section><section id="quiz" class="panel" hidden><div class="quiztop"><span id="count"></span><span id="phase"></span></div><progress id="progress" max="40" value="0"></progress><h2 id="question" tabindex="-1"></h2><div id="pair" class="pair" hidden></div><div id="choices" role="radiogroup" aria-labelledby="question"></div><div class="nav"><button id="back" class="secondary">← 戻る</button><button id="next" class="primary" disabled>次へ →</button></div><button id="quit" class="link">最初に戻る</button></section><section id="result" hidden><div id="resultContent" aria-live="polite"></div><div class="panel actions"><button id="download" class="primary">回答・結果をCSV保存</button><button id="copy" class="secondary">結果をコピー</button><button id="restart" class="secondary">もう一度診断する</button><p id="status" role="status"></p></div></section></main><footer class="wrap">APMC診断 / 試作版 v0.1 · 自己理解・チーム内の対話のための参考情報</footer><script>const QUESTIONS = [
+</style></head><body><header><div class="wrap brand"><span class="logo">A<span>P</span><span>M</span><span>C</span></span><span class="tag">WORK STYLE / BETA 0.2</span></div></header><main class="wrap"><section id="home" class="panel"><div class="eyebrow">仕事での強みを知る、40の質問</div><h1>あなたは職場で、<br>どんなときに力を発揮する？</h1><p class="lead">コンビニ、工場、飲食店、事務、営業など、どんな仕事にもそれぞれの強みがあります。普段の行動や考え方から、あなたの仕事のスタイルを32タイプで考えます。</p><div class="types"><div class="a"><b>A</b><strong>勇者</strong><small>行動型</small></div><div class="p"><b>P</b><strong>賢者</strong><small>計画型</small></div><div class="m"><b>M</b><strong>僧侶</strong><small>管理型</small></div><div class="c"><b>C</b><strong>魔法使い</strong><small>発想型</small></div></div><p>最近6か月の仕事を思い出して、普段の自分に近い答えを選んでください。正社員・パート・アルバイトなど、働き方や役職は問いません。仕事のルールや安全を守る範囲で考え、経験がない質問は「そういう場面がなかった」を選んでください。</p><button id="start" class="primary">診断を始める →</button><p class="note">無料・登録不要。回答はこのブラウザ内のみで処理し、外部には送信しません。検証前の試作版であり、能力の優劣や採用・人事評価を決めるものではありません。</p></section><section id="quiz" class="panel" hidden><div class="quiztop"><span id="count"></span><span id="phase"></span></div><progress id="progress" max="40" value="0"></progress><h2 id="question" tabindex="-1"></h2><div id="pair" class="pair" hidden></div><div id="choices" role="radiogroup" aria-labelledby="question"></div><div class="nav"><button id="back" class="secondary">← 戻る</button><button id="next" class="primary" disabled>次へ →</button></div><button id="quit" class="link">最初に戻る</button></section><section id="result" hidden><div id="resultContent" aria-live="polite"></div><div class="panel actions"><button id="download" class="primary">回答・結果をCSV保存</button><button id="copy" class="secondary">結果をコピー</button><button id="restart" class="secondary">もう一度診断する</button><p id="status" role="status"></p></div></section></main><footer class="wrap">APMC診断 / 試作版 v0.2 · 自己理解・チーム内の対話のための参考情報</footer><script>const QUESTIONS = [
   {
     "n": 1,
-    "text": "仕事が止まっているとき、自分から最初の作業に着手することが多い。"
+    "text": "やることがあるのに、みんなが様子を見ていると、自分からできる作業を始めることが多い。"
   },
   {
     "n": 2,
-    "text": "期限が迫ったとき、必要な相手への連絡や現場対応を引き受けることが多い。"
+    "text": "仕事が時間内に終わりそうにないとき、自分から必要な連絡をしたり、作業に加わったりすることが多い。"
   },
   {
     "n": 3,
-    "text": "大きな目標が示されたとき、達成までの工程を考える役を引き受けることが多い。"
+    "text": "いつもより仕事が多い日は、どう進めれば時間内に終わるかを考えることが多い。"
   },
   {
     "n": 4,
-    "text": "複数の仕事が重なったとき、優先順位や着手する順番を決めることが多い。"
+    "text": "いくつも仕事を頼まれたとき、何から片づけるかを考えてから動くことが多い。"
   },
   {
     "n": 5,
-    "text": "チームの仕事に偏りや滞りがあるとき、役割や負荷の調整に入ることが多い。"
+    "text": "自分は手が空いていて、ほかの人が忙しそうなとき、どの作業を手伝えば全体がうまく回るかを考えることが多い。"
   },
   {
     "n": 6,
-    "text": "同じミスが起きているとき、確認手順や運用ルールを整えることが多い。"
+    "text": "同じ間違いが何度も起きると、チェックの仕方や作業の手順を見直そうとすることが多い。"
   },
   {
     "n": 7,
-    "text": "既存の方法で行き詰まったとき、別の切り口や新しい方法を提案することが多い。"
+    "text": "いつものやり方でうまくいかないとき、「別のやり方ならできるかも」と提案することが多い。"
   },
   {
     "n": 8,
-    "text": "新しい企画を考えるとき、まだ形になっていない商品やサービスの案を出すことが多い。"
+    "text": "仕事中に「こんな道具や案内があったら便利そう」と、新しいアイデアを思いつくことが多い。"
   },
   {
     "n": 9,
-    "text": "準備が途中でも、今できる一歩を見つけて実行できる。"
+    "text": "まだ準備が全部そろっていなくても、今できることを見つけて進められる。"
   },
   {
     "n": 10,
-    "text": "目標から逆算して、必要な作業・順番・期限を組み立てられる。"
+    "text": "何時までに仕事を終えるかが決まれば、必要な作業と順番を考えられる。"
   },
   {
     "n": 11,
-    "text": "人や業務の状況を把握し、仕事が安定して回るよう調整できる。"
+    "text": "自分や周りの人の作業の進み具合を見て、仕事が滞らないように動きを調整できる。"
   },
   {
     "n": 12,
-    "text": "当たり前とされている前提を見直し、別の可能性や方法を考えられる。"
+    "text": "みんなが当たり前にやっている作業でも、「そもそもこのやり方でなくてもいいのでは」と考えられる。"
   },
   {
     "n": 13,
-    "text": "前例のない案件で、まだ接点のない顧客や協力先に自分から働きかける。"
+    "text": "誰もやったことがない仕事があると、自分から詳しそうな人に声をかけるなど、進めるきっかけを作る。"
   },
   {
     "n": 14,
-    "text": "短時間で動く必要があるとき、すぐに着手し、必要な対応を次々に進める。"
+    "text": "急に仕事が増えたとき、すぐに取りかかり、できることを次々に片づける。"
   },
   {
     "n": 15,
-    "text": "目標とやるべきことが決まれば、地道な作業でも成果が出るまで続ける。"
+    "text": "やるべきことが決まっていれば、単調な作業でも最後までコツコツ続ける。"
   },
   {
     "n": 16,
-    "text": "難しい目標に対して、成果への影響が大きい行動を見極め、そこに力を集中する。"
+    "text": "忙しくて全部はできそうにないとき、何をすれば一番仕事が進むかを見極め、そこに力を入れる。"
   },
   {
     "n": 17,
-    "text": "まだ曖昧なアイデアを受け取ると、誰が何をすれば実現できるかを具体化する。"
+    "text": "誰かが「こうしたらもっと働きやすくなるかも」と言ったら、どんな準備や作業があれば実現できるかを考える。"
   },
   {
     "n": 18,
-    "text": "ゴールが決まると、途中で必要な成果や行動量を逆算し、工程に落とし込む。"
+    "text": "終業時間までに終わらせたい仕事があると、残り時間から逆算して、どのくらいのペースで進めればよいかを考える。"
   },
   {
     "n": 19,
-    "text": "計画を立てるとき、失敗しそうな箇所を先に洗い出し、対策を組み込む。"
+    "text": "仕事を始める前に、どこで間違えそうか、何が足りなくなりそうかを考え、対策を用意する。"
   },
   {
     "n": 20,
-    "text": "当初の計画が機能しなくなったとき、顧客の反応や現場の状況をもとに進め方を組み替える。"
+    "text": "急な欠員や予定外の仕事で予定どおりに進まないとき、その場の状況を見ながら作業の順番や進め方を組み直す。"
   },
   {
     "n": 21,
-    "text": "個々のメンバーが別々に動いているとき、役割と責任を整理して同じ目標に向かえるようにする。"
+    "text": "何人かで作業するとき、同じ仕事を二人でやったり、誰もやらない仕事が出たりしないよう、声をかけて分担をそろえる。"
   },
   {
     "n": 22,
-    "text": "担当者によって仕事の品質に差があるとき、誰が担当しても一定の水準を保てる手順を整える。"
+    "text": "人によって作業の仕上がりが違うと、誰がやっても同じようにできる手順を考える。"
   },
   {
     "n": 23,
-    "text": "意見が対立したとき、双方が大切にしていることを聞き、協力できる共通点を探す。"
+    "text": "同僚同士の意見が食い違ったとき、両方の話を聞いて、納得できそうな共通点を探す。"
   },
   {
     "n": 24,
-    "text": "仲間が得意な仕事に集中できていないとき、その妨げになっている負担を見つけて取り除く。"
+    "text": "同僚が本来の仕事に集中できず困っていたら、代わりにできる雑用や準備を引き受けるなど、集中できるようにする。"
   },
   {
     "n": 25,
-    "text": "事業の先行きが見えないとき、数年後にどんな事業や組織になれるかを描く。"
+    "text": "普段の仕事をしながら、「半年後や一年後には、こんな働きやすい職場になっていたらいいな」と具体的に想像する。"
   },
   {
     "n": 26,
-    "text": "今の方法に限界があるとき、前提を問い直し、これまでになかった仕組みや解決策を考える。"
+    "text": "いつものやり方では解決できない困りごとがあると、道具の使い方や仕組みそのものを変えるアイデアを考える。"
   },
   {
     "n": 27,
-    "text": "どの案が有望か分からないとき、未知の方法を小さく試して可能性を探る。"
+    "text": "どのやり方がよいか分からないとき、許される範囲で少しずつ試して、何がうまくいくかを探る。"
   },
   {
     "n": 28,
-    "text": "アイデアが議論の段階で止まっているとき、人が見たり触れたりできる試作品を作る。"
+    "text": "便利そうなアイデアを思いついたら、メモに図を描いたり見本を作ったりして、人に見せられる形にする。"
   },
   {
     "n": 29,
-    "text": "早く動きたい人がいたとき、その人が今動くことで何を得ようとしているかを説明できる。"
+    "text": "準備がまだ途中でもすぐに動きたい人を見ると、その人が早く動こうとする理由が分かる。"
   },
   {
     "n": 30,
-    "text": "現場から先に試したいと言われたとき、早く試すことで分かることを考えられる。"
+    "text": "同僚が「まず少しやってみよう」と言ったとき、実際に試すことで何が分かるのかを考えられる。"
   },
   {
     "n": 31,
-    "text": "準備や計画を求められたとき、着手前に何を決めておく必要があるかを考えられる。"
+    "text": "同僚が「始める前に段取りを決めよう」と言ったとき、何を先に決めておきたいのかが分かる。"
   },
   {
     "n": 32,
-    "text": "工程や優先順位の整理を提案されたとき、どんな手戻りを防ごうとしているかを説明できる。"
+    "text": "作業の順番をきちんと決めたがる人を見ると、その人がどんなやり直しや無駄を防ごうとしているのかが分かる。"
   },
   {
     "n": 33,
-    "text": "確認や見直しを求められたとき、どのようなミスや影響を防ごうとしているかを考えられる。"
+    "text": "もう終わった仕事をもう一度確認したいと言う人を見ると、どんなミスや困りごとを防ぎたいのかが分かる。"
   },
   {
     "n": 34,
-    "text": "役割やルールの明確化を求められたとき、現場のどんな負担や混乱が減るかを説明できる。"
+    "text": "同僚が「誰が何をするか、はっきりさせよう」と言ったとき、そうすることでどんな混乱が減るのかが分かる。"
   },
   {
     "n": 35,
-    "text": "実現方法が見えないアイデアでも、何を変えようとしている提案なのかを読み取れる。"
+    "text": "同僚のアイデアがすぐには実現できそうになくても、その人が何をよくしたいのかを考えられる。"
   },
   {
     "n": 36,
-    "text": "既存の前提を変える提案が出たとき、その提案からどんな選択肢が広がるかを考えられる。"
+    "text": "同僚がいつもと違うやり方を提案したとき、それによってどんな新しいやり方ができそうかを想像できる。"
   },
   {
     "n": 37,
-    "text": "新しい仕事を任されたとき",
-    "I": "関係者の話を聞き、何が求められているかをつかむ",
-    "O": "自分なりの進め方をたたき台として示し、反応をもらう"
+    "text": "初めての作業を任されたとき",
+    "I": "まず経験のある人の話を聞いたり、見本を見たりして理解する",
+    "O": "自分なりの進め方を伝え、相手の反応を聞きながら理解する"
   },
   {
     "n": 38,
-    "text": "問題の原因が見えないとき",
-    "I": "記録や当事者の話を集め、共通点を探す",
-    "O": "仮の原因を書き出して共有し、対話を通じて絞る"
+    "text": "仕事でうまくいかないことがあり、原因が分からないとき",
+    "I": "まず何が起きたかを見たり、人に聞いたりして原因を考える",
+    "O": "思いついた原因を人に話し、やり取りしながら原因を絞る"
   },
   {
     "n": 39,
-    "text": "企画の方向性を決めるとき",
-    "I": "事例や顧客の声に触れ、そこから案を絞る",
-    "O": "ラフ案を見せ、反応を受けて案を絞る"
+    "text": "もっと仕事をやりやすくする方法を考えるとき",
+    "I": "まず周りの作業やほかのやり方を見て、そこから考えをまとめる",
+    "O": "自分の案を簡単なメモや図にして見せ、反応を聞いて考えをまとめる"
   },
   {
     "n": 40,
-    "text": "会議で難しいテーマを扱うとき",
-    "I": "参加者の意見を聞いてから、自分の考えをまとめる",
-    "O": "自分の案を早めに出し、やり取りの中で考えをまとめる"
+    "text": "仕事のやり方について、同僚と意見を出し合うとき",
+    "I": "まずほかの人の意見を聞いてから、自分の考えをまとめる",
+    "O": "まず自分の考えを話し、意見を交わしながら考えをまとめる"
   }
 ];
 const TYPES = {
@@ -1570,7 +1570,7 @@ const TYPES = {
   }
 };
 
-// APMC v0.1. All four component means are equally weighted, per source draft.
+// APMC v0.2: question wording revised. All four component means remain equally weighted.
 (function(root){
 const letters='APMC';
 const codes=['ACM','AAC','AAP','APM','PAC','PPA','PPM','PMC','MPA','MMP','MMC','MCA','CMP','CCM','CCA','CAP'];
@@ -1602,7 +1602,7 @@ function render(focus=true){const q=QUESTIONS[index],io=index>=36,reverse=io&&in
  $('count').textContent=`QUESTION ${index+1} / 40`;$('phase').textContent=io?'考えを進める起点':'普段の仕事での行動';$('progress').value=answers.filter(x=>x!==null).length;
  $('question').textContent=q.text;$('pair').hidden=!io;$('pair').replaceChildren();
  if(io){[reverse?q.O:q.I,reverse?q.I:q.O].forEach((s,i)=>{const d=el('div');d.append(el('b',i?'右':'左'),el('span',s));$('pair').append(d);});}
- const labels=io?['左にかなり近い','やや左に近い','同じくらい','やや右に近い','右にかなり近い']:['ほとんど当てはまらない','あまり当てはまらない','どちらともいえない','やや当てはまる','とても当てはまる','該当する場面がなかった'];
+ const labels=io?['左にかなり近い','やや左に近い','同じくらい','やや右に近い','右にかなり近い']:['ほとんど当てはまらない','あまり当てはまらない','どちらともいえない','やや当てはまる','とても当てはまる','そういう場面がなかった'];
  $('choices').replaceChildren();labels.forEach((label,i)=>{const value=i===5?'na':reverse?5-i:i+1;const b=el('button',undefined,'choice');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',String(answers[index]===value));b.append(el('span',undefined,'dot'),el('span',label));b.onclick=()=>{answers[index]=value;render(false);$('choices').children[i].focus();};$('choices').append(b);});
  $('back').disabled=index===0;$('next').disabled=answers[index]===null;$('next').textContent=index===39?'診断結果を見る →':'次へ →';if(focus)$('question').focus({preventScroll:true});}
 function start(){answers=Array(40).fill(null);index=0;result=null;show('quiz');render();}
@@ -1624,5 +1624,5 @@ function renderResult(){const host=$('resultContent');host.replaceChildren();$('
  host.append(el('p','この結果は自己申告による未検証の傾向です。採点値は能力の絶対評価や診断の確率ではありません。','note'));}
 function summary(){const r=result;if(r.insufficient)return 'APMC診断：回答不足';return 'APMC診断（試作版）\n候補：'+r.near.flatMap(x=>r.ioCandidates.map(i=>x.code+i+' '+TYPES[x.code].name)).join(' / ')+'\nI/O平均：'+r.io.toFixed(2)+'\n該当なし：'+r.absent+'問';}
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(summary());$('status').textContent='コピーしました。';}catch{$('status').textContent='コピーできませんでした。CSV保存をご利用ください。';}};
-$('download').onclick=()=>{const r=result;const rows=[['version','completed_at',...QUESTIONS.map(q=>'Q'+q.n),...Object.keys(r.main).map(k=>'main_'+k),...APMC.codes.map(k=>'score_'+k),'io_mean','candidates','missing','insufficient'],['0.1',new Date().toISOString(),...answers,...Object.values(r.main),...APMC.codes.map(k=>r.ranked.find(x=>x.code===k).score),r.io,r.insufficient?'':r.near.flatMap(x=>r.ioCandidates.map(i=>x.code+i)).join(';'),r.absent,r.insufficient]];const csv=rows.map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=el('a');a.href=url;a.download='apmc-response.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('status').textContent='CSVを保存する操作を開始しました。'};
+$('download').onclick=()=>{const r=result;const rows=[['version','completed_at',...QUESTIONS.map(q=>'Q'+q.n),...Object.keys(r.main).map(k=>'main_'+k),...APMC.codes.map(k=>'score_'+k),'io_mean','candidates','missing','insufficient'],['0.2',new Date().toISOString(),...answers,...Object.values(r.main),...APMC.codes.map(k=>r.ranked.find(x=>x.code===k).score),r.io,r.insufficient?'':r.near.flatMap(x=>r.ioCandidates.map(i=>x.code+i)).join(';'),r.absent,r.insufficient]];const csv=rows.map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=el('a');a.href=url;a.download='apmc-response.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('status').textContent='CSVを保存する操作を開始しました。'};
 </script></body></html>
