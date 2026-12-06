@@ -25,7 +25,7 @@ function render(focus=true){
  });
  $('back').disabled=index===0;$('next').disabled=answers[q.id]===undefined;
  $('next').textContent=index===39?'診断結果を見る →':'次へ →';
- if(focus)$('question').focus({preventScroll:true})
+ if(focus){$('question').focus({preventScroll:true});window.scrollTo({top:0,left:0,behavior:'instant'})}
 }
 $('start').onclick=start;$('restart').onclick=start;
 $('quit').onclick=()=>{if(confirm('途中の回答を破棄して最初に戻りますか？'))show('home')};
