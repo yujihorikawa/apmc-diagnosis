@@ -6,7 +6,13 @@ const historyKey='apmc-daily-v05-last-completed';
 let form=[],answers={},index=0,result=null,previous=null;
 function readHistory(){try{const h=JSON.parse(localStorage.getItem(historyKey)||'null');return h&&Array.isArray(h.ids)&&h.ids.length===40&&new Set(h.ids).size===40&&h.ids.every(id=>Number.isInteger(id)&&id>=1&&id<=80)&&Array.isArray(h.candidates)?h:null}catch{return null}}
 function saveHistory(){try{localStorage.setItem(historyKey,JSON.stringify({ids:form.map(q=>q.id),candidates:result.candidates,insufficient:result.insufficient,at:new Date().toISOString()}));return true}catch{return false}}
-function show(id){['home','quiz','result'].forEach(x=>$(x).hidden=x!==id);window.scrollTo(0,0);}
+let scrollGeneration=0;
+function navigateScroll(target){
+ const generation=++scrollGeneration;
+ const apply=()=>{if(generation!==scrollGeneration)return;if(target==='top'){const root=document.scrollingElement||document.documentElement;root.scrollTop=0;document.documentElement.scrollTop=0;document.body.scrollTop=0;window.scrollTo(0,0)}else{$('next').scrollIntoView({block:'center',inline:'nearest',behavior:'auto'})}};
+ apply();requestAnimationFrame(()=>{if(generation!==scrollGeneration)return;apply();requestAnimationFrame(apply)});
+}
+function show(id){['home','quiz','result'].forEach(x=>$(x).hidden=x!==id);navigateScroll('top');}
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
 function panel(){return el('div',undefined,'panel')}
 function typeKey(code){return code.slice(0,3)+'-'+code.slice(3)}
@@ -21,16 +27,16 @@ function render(focus=true){
  $('question').textContent=q.text;
  const choices=$('choices');choices.replaceChildren();
  [...q.options,{id:'na',text:'どれも近くない・想像しにくい'}].forEach((o,i)=>{
- const b=el('button',undefined,'choice'+(o.id==='na'?' skipchoice':''));b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',String(answers[q.id]===o.id));b.append(el('span',undefined,'dot'),el('span',o.text));b.onclick=()=>{answers[q.id]=o.id;render(false);choices.children[i].focus()};choices.append(b)
+ const b=el('button',undefined,'choice'+(o.id==='na'?' skipchoice':''));b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',String(answers[q.id]===o.id));b.append(el('span',undefined,'dot'),el('span',o.text));b.onclick=()=>{answers[q.id]=o.id;render(false);$('next').focus({preventScroll:true});navigateScroll('next')};choices.append(b)
  });
  $('back').disabled=index===0;$('next').disabled=answers[q.id]===undefined;
  $('next').textContent=index===39?'診断結果を見る →':'次へ →';
- if(focus){$('question').focus({preventScroll:true});window.scrollTo({top:0,left:0,behavior:'instant'})}
+ if(focus){$('question').focus({preventScroll:true});navigateScroll('top')}
 }
 $('start').onclick=start;$('restart').onclick=start;
 $('quit').onclick=()=>{if(confirm('途中の回答を破棄して最初に戻りますか？'))show('home')};
 $('back').onclick=()=>{if(index>0){index--;render()}};
-$('next').onclick=()=>{if(answers[form[index].id]===undefined)return;if(index<39){index++;render();return}result=APMCDailyBank.score(answers,form);show('result');renderResult();if(!saveHistory())$('status').textContent='ブラウザに出題履歴を保存できませんでした。次回は重複する場合があります。'};
+$('next').onclick=()=>{if(answers[form[index].id]===undefined)return;if(index<39){index++;render();return}result=APMCDailyBank.score(answers,form);show('result');renderResult();navigateScroll('top');if(!saveHistory())$('status').textContent='ブラウザに出題履歴を保存できませんでした。次回は重複する場合があります。'};
 function detail(code,parent){
  parent.replaceChildren();
  const base=code.slice(0,3),io=code.slice(-1),t=TYPES[base],key=typeKey(code);
