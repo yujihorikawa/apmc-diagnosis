@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const names={A:'行動',P:'計画',M:'管理',C:'発想'};
 const axes={R:'自然に取る役割',S:'好む解決方法',U:'理解しやすい考え方',IO:'考えを深める方法'};
-const historyKey='apmc-daily-v06-last-completed';
+const historyKey='apmc-daily-v07-last-completed';
 let form=[],answers={},index=0,result=null,previous=null,selectedResultCode=null;
 function readHistory(){try{const h=JSON.parse(localStorage.getItem(historyKey)||'null');return h&&Array.isArray(h.ids)&&h.ids.length===40&&new Set(h.ids).size===40&&h.ids.every(id=>Number.isInteger(id)&&id>=1&&id<=80)&&Array.isArray(h.candidates)?h:null}catch{return null}}
 function saveHistory(){try{localStorage.setItem(historyKey,JSON.stringify({ids:form.map(q=>q.id),candidates:result.candidates,insufficient:result.insufficient,at:new Date().toISOString()}));return true}catch{return false}}
@@ -89,7 +89,7 @@ function renderResult(){
  host.append(el('p','日常で好む行動から職場での役割を推測する試作版です。実際の能力や適性を証明するものではありません。割合は選択比率であり、診断確率ではありません。','note'))
 }
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText('APMC日常診断（試作版）\n候補：'+result.candidates.map(c=>typeKey(c)+' '+TYPES[c.slice(0,3)].name).join(' / '));$('status').textContent='コピーしました。'}catch{$('status').textContent='コピーできませんでした。'}};
-$('download').onclick=()=>{const rows=[['version','completed_at','position','question_id','theme','axis','option_order','selected_option_id','selected_key','candidates','insufficient'],...form.map((q,i)=>['0.6.1',new Date().toISOString(),i+1,q.id,q.theme,q.axis,q.options.map(o=>o.id).join(';'),answers[q.id],q.options.find(o=>o.id===answers[q.id])?.key||'na',result.candidates.join(';'),result.insufficient])];const csv=rows.map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=el('a');a.href=url;a.download='apmc-daily-response.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('status').textContent='CSV保存を開始しました。'};
+$('download').onclick=()=>{const rows=[['version','completed_at','position','question_id','theme','axis','option_order','selected_option_id','selected_key','candidates','insufficient'],...form.map((q,i)=>['0.7',new Date().toISOString(),i+1,q.id,q.theme,q.axis,q.options.map(o=>o.id).join(';'),answers[q.id],q.options.find(o=>o.id===answers[q.id])?.key||'na',result.candidates.join(';'),result.insufficient])];const csv=rows.map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=el('a');a.href=url;a.download='apmc-daily-response.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('status').textContent='CSV保存を開始しました。'};
 
 $('openRelationships').onclick=()=>{if(!selectedResultCode||result?.insufficient)return;renderRelationships(selectedResultCode,$('relationshipContent'));show('relationships')};
 $('returnResult').onclick=()=>show('result');
